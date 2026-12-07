@@ -1,0 +1,30 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Library System</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header><h1>SMART<span>LIBRARY</span></h1>
+<p>Book Management Portal</p></header>
+<main>
+<h2>Add New Book</h2>
+<form id="form">
+<input id="title" placeholder="Book Title" required>
+<input id="author" placeholder="Author" required>
+<button>Add Book</button>
+</form>
+<input id="search" placeholder="Search books...">
+<h2>Book Collection</h2>
+<table>
+<thead><tr><th>Title</th><th>Author</th><th>Status</th><th>Action</th></tr></thead>
+<tbody id="books"></tbody>
+</table>
+<p id="count"></p>
+</main>
+<script src="script.js"></script>
+</body>
+</html>
